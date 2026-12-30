@@ -1,22 +1,29 @@
-# HTML-Resume-Page
+# HTML Resume Page
 
-## Description
-Build Personal Resume website using only for HTML.
+A personal resume page built with pure HTML, without CSS or JavaScript.
 
-## Setup
-1. Download or clone the repository
-2. Open index.html in any browser
+[Live Demo](https://hiteshchoudhary4554.github.io/HTML-Resume-Page/) · [Resume PDF](./HTML%20Resume%20Page.pdf)
 
-## Usage
-Open the live link or open index.html file locally.
+## Sections
 
+Personal information, About, Skills, Experience, Projects, Education and Contact.
 
-## Live Demo
-Link:- https://hiteshchoudhary4554.github.io/HTML-Resume-Page/
+## HTML concepts used
+
+- Semantic tags: `main`, `section`, `footer`, `address`, `time`
+- Forms grouping tags: `fieldset` and `legend` for section boxes
+- Tables for experience and education
+- Lists for skills and project details
+
+## Run locally
+
+```bash
+git clone https://github.com/HiteshChoudhary4554/HTML-Resume-Page.git
+```
+
+Open `index.html` in any browser.
 
 ## Screenshots
-![Resume Preview-1](./images/HTML%20Resume%20Page%20-1.png)
-![Resume Preview-2](./images/HTML%20Resume%20Page%20-2.png)
 
-## Resume PDF
-📄 [Download Resume (PDF)](/HTML%20Resume%20Page.pdf)
+![Resume preview 1](./images/HTML%20Resume%20Page%20-1.png)
+![Resume preview 2](./images/HTML%20Resume%20Page%20-2.png)
